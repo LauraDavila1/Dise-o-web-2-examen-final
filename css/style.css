@@ -1,0 +1,48 @@
+:root{
+	--f7-theme-color:#000;
+	--f7-navbar-bg-color: #fff; /*navbar*/
+	--f7-navbar-link-color: #000; /*navbar link*/
+	--f7-navbar-text-color:#000;
+	--f7-bars-bg-color:#fff;/*toolbar*/
+	--f7-tabbar-link-inactive-color: #333; /*link toolbar*/
+	--f7-block-margin-vertical:20px;
+	--f7-card-footer-border-color:transparent; 
+}
+
+.img-fluid{
+	max-width: 100%;
+}
+
+h1,h2,h3,h4,h5,h6,p{
+	margin: 5px 0;
+}
+
+.texto_cards{
+	text-align: center;
+}
+
+
+.texto_cards1{
+  width: 66.66%;
+  text-align: center;
+}
+
+.texto_cards h3 {
+  margin: 5px 0;
+}
+
+.boton{
+	background-color: tomato;
+}
+
+.texto_pizza{
+	font-size: 50px;
+}
+
+.texto_pizza2{
+	font-size: 30px;
+}
+
+.texto_seeall{
+	text-align: right;
+}
